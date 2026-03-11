@@ -1,0 +1,6 @@
+React.createElement => js object (tag name, attributes(object), children(can be array))
+
+root.render() => it will create tags from the js object and it will replace the content in root element not append.
+
+react can be used in a small portion of our app ex: only in header(root) and the rest be can in the way we intended.
+
